@@ -47,6 +47,9 @@ public class TorpedoStore {
       // simulated failure
       success = false;
     }
+if (this.torpedoCount < 0) {
+  this.torpedoCount = 0; // ensure count never negative
+}
 
     return success;
   }
